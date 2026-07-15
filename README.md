@@ -1,18 +1,23 @@
-## Getting Started
+# Gerenciador de Compras em Java 🛒
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Este é um projeto simples de console desenvolvido em Java que simula o controle de limite de um cartão de crédito. Ele permite que o usuário registre compras informando uma descrição e um valor, validando se há limite disponível antes de aprovar cada transação.
 
-## Folder Structure
+## Funcionalidades
 
-The workspace contains two folders by default, where:
+* **Validação de Limite:** O sistema impede compras que excedam o limite disponível no momento.
+* **Histórico de Compras:** Armazena todas as compras realizadas com sucesso durante a execução.
+* **Ordenação por Valor:** Ao encerrar o programa, a lista de compras é exibida ordenada do menor para o maior preço (utilizando a interface `Comparable`).
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Tecnologias Utilizadas
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+* **Java** (Versão 17 ou superior recomendada)
+* **Scanner** (Para leitura de dados no console)
+* **Collections** (Para gerenciamento e ordenação da lista de compras)
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Como Executar o Projeto
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+1. Certifique-se de ter o JDK instalado em sua máquina.
+2. Compile e execute a classe principal:
+   ```bash
+   javac PrincipalCompras.java Compras.java
+   java PrincipalCompras
